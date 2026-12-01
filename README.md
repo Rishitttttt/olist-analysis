@@ -2,7 +2,7 @@
 
 End-to-end data analysis of **99,441 real orders** from Olist, a Brazilian online marketplace (2016–2018), using **Excel, SQL (PostgreSQL), Python and Power BI**.
 
-🔗 **Live project page:** [[olist-analysis-rabin.netlify.app](https://olist-analysis-rabin.netlify.app/)](olist-analysis-rabin.netlify.app)
+🔗 **Live project page:** [[https://rishitttttt.github.io/olist-analysis/](https://rishitttttt.github.io/olist-analysis/)](rishitttttt.github.io/olist-analysis/)
 
 
 ---
@@ -89,5 +89,3 @@ End-to-end data analysis of **99,441 real orders** from Olist, a Brazilian onlin
 5. Create a `.env` file in the project root with `PG_PASSWORD=your_password`, then run `python/olist_analysis.ipynb`. This writes the clean CSVs to `data/clean/`.
 6. Open `powerbi/olist_dashboard.pbix` and refresh the data source paths if needed.
 
----
-**Author:** Rabin Khadka · [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE)
